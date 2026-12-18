@@ -1,0 +1,59 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache files
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secret files
+.env
+.env.*
+*.env
+*.pem
+*.key
+secrets.json
+secrets.yaml
+secrets.yml
+
+# Local SQLite databases & journal files (never upload private user/feedback data)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+database/product_manager.db
+database/demo_sandbox.db
+
+# Log files
+*.log
+logs/
+
+# Generated temporary & OS files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.matplotlib/
+productpilot_mpl/
+
+# Downloaded or generated export report files
+reports/*.pdf
+reports/*.csv
+reports/*.xlsx
+ProductPilot_*.pdf
+ProductPilot_*.csv
